@@ -1,0 +1,9 @@
+# Structure
+
+The two worlds are placed mirrored to each other, one on the upperside building down, the other in the underground building up.
+
+The buildings are plants which sprout roots. There are two types of roots: Aggressive and Tame. Each building has 4 "outputs" on the other side, determining its productiveness. When a root reaches the other site, the owning building has 25% production. An aggressive root always overrides tame roots, but tame roots shot against each are just blocked by the "older" ones. The root endpoints are visible in the other world, they come through the ceiling or sprout as small shrooms from below.
+
+Buildings can't overlap each other in their world. Their roots have a specific shape which determines the spread of their endpoints. If aggressive roots end up at the same location as a building in the opposite world, it is destroyed, otherwise productions are reduced.
+
+The player starts with 4 minions and 1000 resources. A creature eats up the resource stash and it has to be filled up over time. Some buildings produce new resources, but building them always cost resources.
