@@ -7,3 +7,12 @@ The buildings are plants which sprout roots. There are two types of roots: Aggre
 Buildings can't overlap each other in their world. Their roots have a specific shape which determines the spread of their endpoints. If aggressive roots end up at the same location as a building in the opposite world, it is destroyed, otherwise productions are reduced.
 
 The player starts with 4 minions and 1000 resources. A creature eats up the resource stash and it has to be filled up over time. Some buildings produce new resources, but building them always cost resources.
+
+# Goal
+
+The goal for each player is to feed a special creature.
+
+* The gnomes on the overworld try to feed a caterpillar.
+* The gnomes on the underworld try to feed a worm.
+
+The creature's hunger and size frows over time. If the player can't feed it anymore, the creature eats his civilization and the player looses.
