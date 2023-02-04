@@ -1,0 +1,1 @@
+The Civilization of the Gardengnomes lives in the overworld.
