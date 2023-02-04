@@ -23,7 +23,17 @@ The creature's hunger and size frows over time. If the player can't feed it anym
 
 Each player takes control of a civilization of gnomes.
 ## Gardengnomes
-These gnomes live on the Overworld.
+* These gnomes live on the Overworld.
+* They start with a storage building where all ther food will be storaged.
+* They can build three different sort of buildings:
+** The Tree which gives access to new workers
+** The Berrybush which produces more food
+** The Thorn Rose which can be used to obstruct the player in the Underworld.
 
 ## Mushroom Gnomes
-These gnomes live in the Underworld
+* These gnomes live in the Underworld.
+* They start with a storage building where all ther food will be storaged.
+* They can build three different sort of buildings:
+** The Porcini which gives access to new workers
+** The Chanterelle which produces more food
+** The Mungus which can be used to obstruct the player in the Underworld.
