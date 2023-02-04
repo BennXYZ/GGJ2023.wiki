@@ -8,11 +8,22 @@ Buildings can't overlap each other in their world. Their roots have a specific s
 
 The player starts with 4 minions and 1000 resources. A creature eats up the resource stash and it has to be filled up over time. Some buildings produce new resources, but building them always cost resources.
 
+
 # Goal
 
-The goal for each player is to feed a special creature.
+The goal for each player is to feed a special creature to please it and to survive longer than the other player.
 
 * The gnomes on the overworld try to feed a caterpillar.
 * The gnomes on the underworld try to feed a worm.
 
 The creature's hunger and size frows over time. If the player can't feed it anymore, the creature eats his civilization and the player looses.
+
+
+# Player
+
+Each player takes control of a civilization of gnomes.
+## Gardengnomes
+These gnomes live on the Overworld.
+
+## Mushroom Gnomes
+These gnomes live in the Underworld
