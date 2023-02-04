@@ -8,7 +8,7 @@ The garden gnomes live in the overworld.
   * **Overworld:** The tree trunk has windows in it and a small entrance. The green keaves can be seen hanging.
   * **Underworld:** The wooden roots go deep inside the earth. They are big in comparison to the roots of other plants.
 
-* Usage: The gnomes live inside the tree.
+* Usage: The gnomes live inside the tree. Get new workers.
 
 * Effect: Gives + X free workers
 
@@ -31,13 +31,14 @@ The garden gnomes live in the overworld.
 ## Thorn Rose
 
 * Appearance:
-  * **Overworld:**
-  * **Underworld:**
+  * **Overworld:** A red rose.
+  * **Underworld:** Thorny roots obstruct Buildings and Space in the Underworld.
 
-* Usage:
+* Usage: Obstruct progress of Underworld-Player
+
+* Effect: Roots go straight down in the Underworld.
 1. Can destroy Buildings on the overworld if it hits them
-2. 
-
-* Effect:
+2. Can blockade building space
+3. Can destroy root connections on his way and lower the efficiency of production buildings.
 
 * Height x Length: 1 x 1 Units
