@@ -14,6 +14,9 @@
 * Der Zuwachs wird in grüner Farbe dargestellt wenn er positiv ist. Negativer Zuwachs wird in roter Farbe dargestellt.
 
 ## Freie Arbeiter
-1. Overworld:
+* Links neben der Ressourcen-Vorratsanzeige wird die Zahl aller freien Arbeiter angezeigt.
+* Links neben der Zahl wird ein Arbeiter-Icon angezeigt
 
 2. Underworld:
+* Links neben der Ressourcen-Vorratsanzeige wird die Zahl aller freien Arbeiter angezeigt.
+* Links neben der Zahl wird ein Arbeiter-Icon angezeigt
